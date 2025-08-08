@@ -16,7 +16,11 @@ public class Evento {
     protected LocalDate dataEvento;
     @Column(name = "nm_evento")
     protected String nomeEvento;
+<<<<<<< Updated upstream
     @Column(name = "dsc_evento")
+=======
+    @Column(name = "descricao_evento")
+>>>>>>> Stashed changes
     protected String descricao;
     @Column(name = "st_evento")
     protected Situacao stEvento;
